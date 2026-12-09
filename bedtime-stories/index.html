@@ -60,8 +60,8 @@
   </header>
   <main>
     <article id="en" lang="en">
-      <p class="meta">Effective 11 November 2026. Last updated 11 November 2026 (Asia/Taipei). Package name <code>tw.yule.bedtimestories</code>. Publisher: 予樂工坊 (YU LE WORKSHOP).</p>
-      <p>This policy describes the Android app Bedtime Stories: Voice Clone — <em>Read bedtime stories in your own voice</em> (睡前故事：AI 聲音克隆). The app is intended for parents and other adults aged 18 and over, who may read stories aloud to their family. It is the policy to host and paste into Google Play. It matches the app as built: on-device voice cloning; a fixed library of 20 public-domain and original-rewrite bedtime stories (10 in Traditional Chinese and 10 in English); optional download of public model files; Google Play Billing with on-device receipt verification; background playback through a foreground media service and notification; and no publisher account, advertising, or analytics SDK.</p>
+      <p class="meta">Effective 9 December 2026 (app version 0.4.0). Last updated 9 December 2026 (Asia/Taipei). Package name <code>tw.yule.bedtimestories</code>. Publisher: 予樂工坊 (YU LE WORKSHOP).</p>
+      <p>This policy describes the Android app Bedtime Stories: Voice Clone — <em>Read bedtime stories in your own voice</em> (睡前故事：AI 聲音克隆). The app is intended for parents and other adults aged 18 and over, who may read stories aloud to their family. It is the policy to host and paste into Google Play. It matches the app as built: on-device voice cloning; a fixed library of 20 public-domain and original-rewrite bedtime stories (10 in Traditional Chinese and 10 in English); optional download of public model files; Google Play Billing with on-device receipt verification; background playback through a foreground media service and notification; and, in the free version only, ads served by Google AdMob with consent managed by Google’s User Messaging Platform (UMP). There is no publisher account and no analytics product of our own. Any paid plan (monthly, yearly, or lifetime) removes all ads.</p>
 
       <h2>Who we are</h2>
       <p>The publisher is 予樂工坊 (YU LE WORKSHOP). The app does not ask you to create an account with us. There is no publisher login, password, or profile, and no cross-device sync of your voice or library.</p>
@@ -94,16 +94,22 @@
         <li>If you install a model pack, the published model files are stored in the app’s private storage so cloning can run offline.</li>
         <li>If you buy the lifetime plan, a signed Google Play receipt (which includes a purchase token) may be stored in the app’s private storage so access can be checked after a restart. That copy is verified on the device with Google’s public Play licensing key. It is not uploaded to us and, like other local data, is not encrypted at rest. Subscriptions are checked with Google Play when you open or return to the app, rather than being unlocked from a stored receipt alone.</li>
       </ul>
-      <p>We do not collect your name, email address, phone number, or Google account identifier in the app. We do not run our own analytics or crash-reporting product, and the app does not include advertising or tracking SDKs.</p>
+      <p>We do not collect your name, email address, phone number, or Google account identifier in the app. We do not run our own analytics or crash-reporting product. Starting with version 0.4.0, the free version includes the Google Mobile Ads SDK (AdMob) and Google’s User Messaging Platform; see “Advertising (free version)” below.</p>
+
+      <h2>Advertising (free version)</h2>
+      <p>The free version shows ads from <strong>Google AdMob</strong>: an app-open ad (at most about once every four hours, never on first launch), an interstitial ad only at a natural break after a story has finished and you leave it, and an optional <strong>rewarded ad</strong> that you choose to watch in exchange for one extra free story. Ads are never shown while a story is playing, nor during voice consent, recording, purchase, or parental-gate screens. <strong>If you have any paid plan (monthly, yearly, or lifetime), the app does not load or show any ads and does not initialize the ads SDK.</strong></p>
+      <p>When ads are enabled, the Google Mobile Ads SDK and UMP SDK (provided by Google LLC) may collect and process, and share with Google: the device’s <strong>advertising ID</strong> (Android Advertising ID / AD_ID) and other device or app identifiers; IP address, which may be used to estimate <strong>approximate location</strong>; app interactions with ads (such as ad views and taps) and app-launch information; and diagnostic information such as crash logs and performance data related to the SDK. Google uses this data to serve and measure ads, for analytics about ads, and to prevent fraud and abuse. Data is encrypted in transit. Where required (for example in the EEA, UK, or Switzerland, or under US state privacy laws), the app asks for your consent or choices through Google’s consent message before ads are requested, and personalized ads are only shown as permitted by your choices. When the law requires it, an <strong>“Ad privacy options”</strong> entry appears in Settings so you can change or withdraw your choice at any time. You can also reset or delete your advertising ID, or opt out of ads personalization, in your Android device settings.</p>
+      <p><strong>Your voice samples, voiceprint, generated story audio, and the stories you play are never shared with Google AdMob or any advertiser.</strong> The app is intended for adults and is not in Google Play’s Designed for Families program. Learn how Google uses data: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>; <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; <a href="https://support.google.com/admob/answer/6128543">AdMob and user data</a>.</p>
 
       <h2>Permissions</h2>
       <ul>
         <li><strong>Microphone</strong> is requested only when you start a recording, so the app can capture your own voice sample. You can refuse or later revoke it in Android settings. Listening to stories does not need the microphone.</li>
-        <li><strong>Internet</strong> is used to download the public model pack when you ask the app to, and to communicate with Google Play when you buy or restore a plan. It would also be used if a server were later configured as described above. Cached story audio can be replayed offline.</li>
+        <li><strong>Internet</strong> is used to download the public model pack when you ask the app to, to communicate with Google Play when you buy or restore a plan, and in the free version to request ads and consent messages from Google. It would also be used if a server were later configured as described above. Cached story audio can be replayed offline.</li>
         <li><strong>Wake lock</strong> is used so playback can continue during a sleep timer.</li>
         <li><strong>Foreground media playback</strong> is used so narration can continue after you go Home or turn the screen off, including while a sleep timer is running. The app runs a foreground media playback service for this purpose.</li>
         <li><strong>Notifications</strong> are used to show a playback notification while that service is running. You can refuse or later revoke notification permission in Android settings; the system may then limit background playback.</li>
         <li><strong>File import</strong> uses Android’s system file picker. The app does not request broad access to your shared storage. Only a file you pick is copied into app-private storage.</li>
+        <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>, plus Android Privacy Sandbox ad-services permissions added by the Google Mobile Ads SDK) lets the ads SDK read the device advertising ID for ads, measurement, and fraud prevention, subject to your device settings and consent choices.</li>
       </ul>
 
       <h2>Model downloads</h2>
@@ -141,7 +147,8 @@
       <ul>
         <li><strong>Google Play</strong> — distribution of the app and payment processing (including the purchase receipts the app verifies on the device), under Google’s terms and privacy policy.</li>
         <li><strong>GitHub</strong> — only as the public host of model-pack files you choose to download, as described above.</li>
-        <li>We do not sell your personal information. We do not share your voice sample or voiceprint with advertisers or a third-party speech API. We may disclose information if required by law or to protect rights, but the current version does not send your voice data to us.</li>
+        <li><strong>Google AdMob and User Messaging Platform (Google LLC)</strong> — free version only: ad serving, ad measurement, consent management, and fraud prevention, using the data described in “Advertising (free version)”. Not used for users with a paid plan.</li>
+        <li>We do not sell your personal information for money. Where a law treats ad-related data sharing with Google as a “sale” or “sharing”, you can use the consent or privacy choices in the app (when shown) and your Android ads settings. We do not share your voice sample or voiceprint with advertisers or a third-party speech API. We may disclose information if required by law or to protect rights, but the current version does not send your voice data to us.</li>
       </ul>
 
       <h2>Security</h2>
@@ -156,8 +163,8 @@
 
     <article id="zh" class="lang" lang="zh-Hant">
       <h2>繁體中文</h2>
-      <p class="meta">生效日：2026年11月11日。最後更新：2026年11月11日（Asia/Taipei）。套件名稱 <code>tw.yule.bedtimestories</code>。發布者：予樂工坊（YU LE WORKSHOP）。</p>
-      <p>本政策說明 Android 應用程式「睡前故事：AI 聲音克隆」（Bedtime Stories: Voice Clone — Read bedtime stories in your own voice）。本 App 供年滿 18 歲的家長與其他成年人使用，可由成人為家人朗讀故事。這是準備放上網站並貼到 Google Play 的版本，內容對應目前的應用程式：裝置端語音克隆；固定 20 則公版／原創改寫睡前故事（繁體中文 10 則、英文 10 則）；可選的公開模型檔下載；以 Google 公開授權金鑰在裝置上驗證的 Google Play 帳單；以前景媒體服務與通知繼續背景播放；沒有向我們註冊的帳號，也沒有廣告或分析 SDK。</p>
+      <p class="meta">生效日：2026年12月9日（應用程式版本 0.4.0）。最後更新：2026年12月9日（Asia/Taipei）。套件名稱 <code>tw.yule.bedtimestories</code>。發布者：予樂工坊（YU LE WORKSHOP）。</p>
+      <p>本政策說明 Android 應用程式「睡前故事：AI 聲音克隆」（Bedtime Stories: Voice Clone — Read bedtime stories in your own voice）。本 App 供年滿 18 歲的家長與其他成年人使用，可由成人為家人朗讀故事。這是準備放上網站並貼到 Google Play 的版本，內容對應目前的應用程式：裝置端語音克隆；固定 20 則公版／原創改寫睡前故事（繁體中文 10 則、英文 10 則）；可選的公開模型檔下載；以 Google 公開授權金鑰在裝置上驗證的 Google Play 帳單；以前景媒體服務與通知繼續背景播放；以及僅在免費版中，由 Google AdMob 提供的廣告，並透過 Google 使用者訊息平台（UMP）管理同意。沒有向我們註冊的帳號，我們也沒有自己的分析產品。任何付費方案（月訂、年訂或終身）皆完全移除廣告。</p>
 
       <h3>我們是誰</h3>
       <p>發布者是予樂工坊（YU LE WORKSHOP）。應用程式不會要求你向我們註冊帳號，沒有發布者登入、密碼或個人檔案，也不會把你的聲音或書庫同步到其他裝置。</p>
@@ -190,16 +197,22 @@
         <li>若你安裝模型包，公開的模型檔會存在應用程式私有空間，以便離線克隆。</li>
         <li>若你購買終身方案，應用程式可能把經簽署的 Google Play 收據（內含購買憑證）存在其私有空間，以便重新啟動後檢查權益。該副本以 Google 的 Play 授權公鑰在裝置上驗證，不會上傳給我們；與其他本機資料一樣，目前沒有靜態加密。訂閱權益會在你開啟或回到應用程式時向 Google Play 查詢，而不是只靠本機儲存的收據解鎖。</li>
       </ul>
-      <p>我們不會在應用程式中蒐集你的姓名、電子郵件、電話或 Google 帳戶識別碼。我們沒有自己的分析或當機回報產品，應用程式也不包含廣告或追蹤 SDK。</p>
+      <p>我們不會在應用程式中蒐集你的姓名、電子郵件、電話或 Google 帳戶識別碼。我們沒有自己的分析或當機回報產品。自 0.4.0 版起，免費版包含 Google Mobile Ads SDK（AdMob）與 Google 使用者訊息平台（UMP），詳見下方「廣告（免費版）」。</p>
+
+      <h3>廣告（免費版）</h3>
+      <p>免費版會顯示 <strong>Google AdMob</strong> 廣告：開啟應用程式廣告（大約每四小時最多一次，首次啟動不顯示）、插頁廣告（只在故事播放完畢、你離開該故事時的自然段落顯示），以及你自行選擇觀看、可換得 1 則額外免費故事的<strong>獎勵廣告</strong>。故事播放中，以及聲音同意、錄音、購買、家長閘門等畫面，絕不顯示廣告。<strong>只要你擁有任何付費方案（月訂、年訂或終身），應用程式就不會載入或顯示任何廣告，也不會初始化廣告 SDK。</strong></p>
+      <p>啟用廣告時，Google Mobile Ads SDK 與 UMP SDK（由 Google LLC 提供）可能蒐集、處理並與 Google 分享：裝置的<strong>廣告 ID</strong>（Android 廣告 ID／AD_ID）及其他裝置或應用程式識別碼；IP 位址（可能用於推估<strong>大略位置</strong>）；與廣告的互動（例如曝光與點擊）及應用程式啟動資訊；以及與 SDK 相關的診斷資訊（例如當機紀錄與效能資料）。Google 使用這些資料來投放與衡量廣告、進行廣告相關分析，以及防範詐欺與濫用。資料在傳輸時加密。依法需要時（例如歐洲經濟區、英國、瑞士，或美國各州隱私法），應用程式會在請求廣告前，透過 Google 的同意訊息詢問你的同意或選擇，個人化廣告只會在你的選擇允許下顯示。依法需要時，「設定」中會出現<strong>「廣告隱私選項」</strong>，讓你隨時變更或撤回選擇。你也可以在 Android 裝置設定中重設或刪除廣告 ID，或停用廣告個人化。</p>
+      <p><strong>你的語音樣本、聲紋、生成的故事音訊，以及你播放的故事，絕不會分享給 Google AdMob 或任何廣告商。</strong>本 App 以成年人為對象，未參加 Google Play「適合闔家使用」計畫。了解 Google 如何使用資料：<a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW">Google 如何使用採用其服務的網站或應用程式資訊</a>；<a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>；<a href="https://support.google.com/admob/answer/6128543?hl=zh-Hant">AdMob 與使用者資料</a>。</p>
 
       <h3>權限</h3>
       <ul>
         <li><strong>麥克風</strong>只在你按下開始錄音時才會請求，用來擷取你本人的語音樣本。你可以拒絕，或之後在 Android 設定中撤回。只聽故事不需要麥克風。</li>
-        <li><strong>網路</strong>用於在你要求時下載公開模型包，以及在購買或還原方案時與 Google Play 通訊。若日後依上文設定了伺服器，也會用到網路。已快取的故事音檔可以離線重播。</li>
+        <li><strong>網路</strong>用於在你要求時下載公開模型包、在購買或還原方案時與 Google Play 通訊，以及在免費版中向 Google 請求廣告與同意訊息。若日後依上文設定了伺服器，也會用到網路。已快取的故事音檔可以離線重播。</li>
         <li><strong>保持喚醒（Wake lock）</strong>用於睡眠計時器期間繼續播放。</li>
         <li><strong>前景媒體播放</strong>用於在你回到桌面或關閉螢幕後繼續朗讀，包括睡眠計時器仍在計時時。應用程式會為此執行前景媒體播放服務。</li>
         <li><strong>通知</strong>用於在上述服務執行時顯示播放通知。你可以拒絕，或之後在 Android 設定中撤回通知權限；系統之後可能限制背景播放。</li>
         <li><strong>檔案匯入</strong>透過 Android 系統檔案選擇器完成。應用程式不會要求廣泛存取你的共用儲存空間，只會把你選取的檔案複製到應用程式私有空間。</li>
+        <li><strong>廣告 ID</strong>（<code>com.google.android.gms.permission.AD_ID</code>，以及 Google Mobile Ads SDK 加入的 Android 隱私沙箱廣告服務權限）讓廣告 SDK 依你的裝置設定與同意選擇讀取裝置廣告 ID，用於廣告、成效衡量與防範詐欺。</li>
       </ul>
 
       <h3>模型下載</h3>
@@ -237,7 +250,8 @@
       <ul>
         <li><strong>Google Play</strong>——應用程式發行與付款處理（包括應用程式在裝置上驗證的購買收據），適用 Google 的條款與隱私權政策。</li>
         <li><strong>GitHub</strong>——僅作為你選擇下載之模型包的公開托管方，詳見上文。</li>
-        <li>我們不出售你的個人資料。我們不會把你的語音樣本或聲紋提供給廣告商或第三方語音 API。法律要求或為保護權利所必需時，可能揭露資料；但目前版本並不會把你的語音資料傳送給我們。</li>
+        <li><strong>Google AdMob 與使用者訊息平台（Google LLC）</strong>——僅限免費版：廣告投放、廣告成效衡量、同意管理與防範詐欺，使用「廣告（免費版）」所述資料。付費方案使用者不適用。</li>
+        <li>我們不會為金錢出售你的個人資料。若法律將與 Google 分享廣告相關資料視為「出售」或「分享」，你可使用應用程式內（顯示時）的同意或隱私選項，以及 Android 的廣告設定。我們不會把你的語音樣本或聲紋提供給廣告商或第三方語音 API。法律要求或為保護權利所必需時，可能揭露資料；但目前版本並不會把你的語音資料傳送給我們。</li>
       </ul>
 
       <h3>安全</h3>
